@@ -1,0 +1,147 @@
+/* General Reset & Base Styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.navbar-brand {
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.navbar .form-control {
+  border-radius: 20px;
+}
+
+/* Carousel */
+.carousel-caption h5 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+.carousel-caption p {
+  font-size: 1.2rem;
+}
+.carousel-caption .btn {
+  margin-top: 10px;
+}
+
+/* Flex Section */
+section.d-flex div {
+  margin: 10px;
+  max-width: 300px;
+}
+section.d-flex img {
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+section.d-flex p {
+  margin-top: 8px;
+  font-size: 0.95rem;
+}
+
+/* Gallery Grid */
+.item-box {
+  background-color: #d3d3d3; /* Fallback */
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+/* Desktop Heights */
+@media (min-width: 992px) {
+  .inner-row-height {
+    height: 200px;
+  }
+  .bottom-row-height {
+    height: 300px;
+  }
+}
+
+/* Mobile/Tablet Fallback */
+@media (max-width: 991px) {
+  .item-box {
+    min-height: 250px;
+  }
+}
+
+
+
+/* Cards */
+.card {
+  margin: 15px;
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card .btn {
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.card .btn:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  margin-top: 40px;
+}
+footer h5 {
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+footer a {
+  text-decoration: none;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+footer .btn {
+  margin-top: 10px;
+  border-radius: 20px;
+}
+
+/* Back to Top Button */
+footer .btn-outline-light:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+  .carousel-caption h5 {
+    font-size: 1.5rem;
+  }
+  .carousel-caption p {
+    font-size: 1rem;
+  }
+  section.d-flex {
+    flex-direction: column;
+    align-items: center;
+  }
+  .gallery .row {
+    row-gap: 15px;
+  }
+  .card {
+    width: 100%;
+    max-width: 350px;
+  }
+}
+
+@media (max-width: 576px) {
+  .navbar .form-control {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  .carousel-caption h5 {
+    font-size: 1.2rem;
+  }
+  .carousel-caption p {
+    font-size: 0.9rem;
+  }
+}
